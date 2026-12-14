@@ -1,6 +1,6 @@
 # SRA – Sistema de Reservas Académicas
 
-Equipo [número] · ITSA 2440 – Principios de Diseño de Software
+ITSA 2440 – Principios de Diseño de Software
 
 Sistema de consola para reservar salas, laboratorios y tutorías. Está hecho en Python con tres capas (Presentación, Negocio e Infraestructura) y guarda los datos en archivos JSON.
 
