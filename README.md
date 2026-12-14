@@ -71,5 +71,5 @@ tests/                     ← pruebas con pytest
 
 ## Integrantes
 
-- Yareliz [apellido]
+- Yareliz O. Catalán Velázquez - R00609515
 - Adriana M. Marrero Sanchez - R00627200
