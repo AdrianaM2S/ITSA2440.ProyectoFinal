@@ -72,4 +72,4 @@ tests/                     ← pruebas con pytest
 ## Integrantes
 
 - Yareliz [apellido]
-- Adriana M. Marrero Sanchez - R00627200
+- Adriana M. Marrero Sanchez
